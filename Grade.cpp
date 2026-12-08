@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
     int score ;
-    cin score ;
+    cin >> score ;
     if (score < 0 || score > 100){
        cout << "Invalid score" << endl;
     }else if (score >= 90){
