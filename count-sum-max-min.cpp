@@ -37,12 +37,11 @@ int main()
            mn = x;
       }
     }
-  }  
-    
     cout << "Count: " << count << endl;   
     cout << "Sum: " << sum << endl;   
     cout << "Max: " << mx << endl;      
     cout << "Min: " << mn << endl; 
-    
+  }
+  
     return 0;
 }        
